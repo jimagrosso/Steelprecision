@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Servilleteros personalizados con tu logo | Steel Precision</title>
+<meta name="description" content="Servilleteros de acero cortados en láser con el logo de tu negocio y pintura electrostática. Para restaurantes, pizzerías, cafeterías y panaderías. Envíos a toda Venezuela.">
+<meta property="og:title" content="Servilleteros con el logo de tu negocio | Steel Precision">
+<meta property="og:description" content="Acero cortado en láser + pintura electrostática. Desde $7 c/u a tasa BCV. Envíos a todo el país.">
+<meta property="og:image" content="https://steelprecision.net/img/servilleteros/hero.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@700;900&family=Rajdhani:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0a0a0a;--card:#161616;--line:#2c2c2c;--muted:#9a9a9a;--orange:#ff6b35;--green:#25D366;--display:'Orbitron',sans-serif;--body:'Rajdhani',sans-serif}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:var(--body);background:var(--bg);color:#e8e8e8;line-height:1.45;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+img{display:block;max-width:100%;height:auto}
+.top{position:sticky;top:0;z-index:20;background:rgba(10,10,10,.94);backdrop-filter:blur(8px);border-bottom:2px solid var(--orange)}
+.top-in{max-width:1100px;margin:0 auto;padding:.6rem 1rem;display:flex;align-items:center;justify-content:space-between;gap:.8rem}
+.logo{font-family:var(--display);font-weight:900;font-size:1rem;letter-spacing:1.5px;background:linear-gradient(135deg,#fff,var(--orange));-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;text-decoration:none}
+.wa-top{background:var(--green);color:#fff;text-decoration:none;font-weight:700;font-size:.95rem;padding:.42rem .9rem;border-radius:999px;white-space:nowrap}
+.wrap{max-width:1100px;margin:0 auto;padding:0 1rem}
+
+/* HERO: la foto va primero */
+.hero-img{width:100%;aspect-ratio:16/9;object-fit:cover;background:#1a1a1a}
+.hero{padding:1rem 1rem .4rem}
+.badge{display:inline-block;font-size:.85rem;font-weight:700;letter-spacing:.5px;color:var(--orange);border:1px solid var(--orange);border-radius:999px;padding:.12rem .65rem;margin-bottom:.55rem}
+h1{font-family:var(--display);font-size:1.45rem;line-height:1.22;margin-bottom:.45rem}
+h1 span{color:var(--orange)}
+.lead{color:#cfcfcf;font-size:1.12rem;margin-bottom:.8rem}
+.from{display:flex;align-items:baseline;gap:.45rem;margin-bottom:.9rem}
+.from b{font-family:var(--display);font-size:1.7rem;color:#fff}
+.from small{color:var(--muted);font-weight:600}
+.cta{display:flex;align-items:center;justify-content:center;gap:.5rem;width:100%;background:var(--green);color:#fff;text-decoration:none;font-weight:700;font-size:1.15rem;padding:.9rem 1rem;border-radius:12px;border:0;cursor:pointer;font-family:var(--body)}
+.cta svg{width:22px;height:22px;fill:#fff}
+.cta.alt{background:transparent;border:1.5px solid var(--line);color:#eee;margin-top:.6rem}
+.ticks{display:grid;grid-template-columns:1fr 1fr;gap:.4rem .8rem;margin:1rem 0 .2rem;font-size:1rem;font-weight:600;color:#d6d6d6}
+.ticks div::before{content:"✓ ";color:var(--orange)}
+
+section{padding:1.8rem 0 .4rem;scroll-margin-top:70px}
+h2{font-family:var(--display);font-size:1.1rem;letter-spacing:.5px;margin-bottom:.3rem}
+.sub{color:var(--muted);font-size:1.03rem;margin-bottom:1rem}
+
+/* pasos */
+.steps{display:grid;gap:.7rem;counter-reset:s}
+.step{display:flex;gap:.8rem;align-items:flex-start;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:.8rem .9rem}
+.step::before{counter-increment:s;content:counter(s);flex:0 0 32px;height:32px;border-radius:50%;background:var(--orange);color:#111;font-family:var(--display);font-weight:900;display:flex;align-items:center;justify-content:center}
+.step b{display:block;color:#fff;font-size:1.1rem}
+.step span{color:var(--muted)}
+
+/* modelos */
+.grid{display:grid;grid-template-columns:1fr;gap:1rem}
+@media(min-width:640px){.grid{grid-template-columns:1fr 1fr}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column}
+.card img{width:100%;aspect-ratio:16/10;object-fit:cover;background:#222}
+.body{padding:.85rem .95rem 1rem;display:flex;flex-direction:column;gap:.45rem;flex:1}
+.name{font-size:1.3rem;font-weight:700;color:#fff;line-height:1.15}
+.code{font-size:.85rem;color:var(--muted);font-weight:600;letter-spacing:.4px}
+.chips{display:flex;flex-wrap:wrap;gap:.35rem}
+.chips span{font-size:.85rem;font-weight:600;background:#202020;border:1px solid var(--line);border-radius:6px;padding:.12rem .5rem;color:#cfcfcf}
+.desc{color:#bdbdbd;font-size:1rem}
+.row{display:flex;align-items:center;justify-content:space-between;gap:.6rem;margin-top:auto;padding-top:.35rem}
+.price{font-family:var(--display);font-size:1.25rem;color:#fff}
+.price small{display:block;font-family:var(--body);font-size:.8rem;color:var(--muted);font-weight:600}
+.pick{background:var(--orange);color:#111;font-weight:700;font-size:1rem;padding:.6rem .95rem;border-radius:10px;border:0;cursor:pointer;font-family:var(--body)}
+
+/* colores */
+.colors{display:flex;flex-wrap:wrap;gap:.55rem}
+.sw{display:flex;align-items:center;gap:.45rem;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:.3rem .75rem .3rem .35rem;font-weight:600}
+.sw i{width:22px;height:22px;border-radius:50%;border:1px solid #555}
+
+.cgroup{margin-bottom:1rem}
+.cgroup h3{font-size:1.05rem;font-weight:700;color:#fff;margin-bottom:.45rem}
+.cgroup h3 small{color:var(--orange);font-weight:700;margin-left:.35rem}
+.cgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.55rem}
+@media(min-width:640px){.cgrid{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.chip{background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.chip i{display:block;height:58px;border-bottom:1px solid var(--line)}
+.chip i.tex{background-image:radial-gradient(rgba(255,255,255,.13) 1px,transparent 1.3px),radial-gradient(rgba(0,0,0,.25) 1px,transparent 1.3px)!important;background-size:5px 5px,7px 7px!important;background-position:0 0,2px 3px!important}
+.chip div{padding:.45rem .6rem .55rem}
+.chip b{display:block;color:#fff;font-size:1rem;line-height:1.15}
+.chip span{display:block;color:var(--muted);font-size:.85rem;font-weight:600}
+
+/* precios */
+table{width:100%;border-collapse:collapse;background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden;font-size:1.02rem}
+th,td{padding:.6rem .7rem;text-align:left;border-bottom:1px solid var(--line)}
+th{font-weight:700;color:var(--muted);font-size:.9rem;letter-spacing:.3px}
+td b{color:#fff;font-family:var(--display);font-size:1rem}
+tr:last-child td{border-bottom:0}
+.hl td{background:rgba(255,107,53,.08)}
+.note{color:var(--muted);font-size:.95rem;margin-top:.6rem}
+
+/* plano */
+.flat{display:grid;gap:.8rem}
+@media(min-width:760px){.flat{grid-template-columns:1.2fr 1fr;align-items:center}}
+.flat img{border-radius:12px;border:1px solid var(--line)}
+.flat ul{list-style:none;display:grid;gap:.4rem;font-size:1.05rem}
+.flat li::before{content:"› ";color:var(--orange);font-weight:700}
+
+/* para quién */
+.for{display:flex;flex-wrap:wrap;gap:.45rem}
+.for span{background:#141414;border:1px solid var(--line);border-radius:999px;padding:.3rem .8rem;font-weight:600}
+
+/* cotizador */
+.quote{background:#121212;border:1px solid var(--orange);border-radius:14px;padding:1rem}
+.quote label{display:block;font-weight:700;margin:.7rem 0 .3rem;color:#ddd}
+.quote select,.quote input{width:100%;padding:.7rem .75rem;border-radius:10px;border:1px solid var(--line);background:#1b1b1b;color:#fff;font-family:var(--body);font-size:1.05rem}
+.qty{display:flex;align-items:center;gap:.5rem}
+.qty button{width:46px;height:46px;border-radius:10px;border:1px solid var(--line);background:#1f1f1f;color:#fff;font-size:1.4rem;cursor:pointer}
+.qty input{text-align:center;font-family:var(--display)}
+.check{display:flex;align-items:center;gap:.5rem;margin-top:.7rem;font-weight:600}
+.check input{width:20px;height:20px}
+.total{display:flex;justify-content:space-between;align-items:baseline;margin:1rem 0 .8rem;padding-top:.8rem;border-top:1px solid var(--line)}
+.total span{color:var(--muted);font-weight:600}
+.total b{font-family:var(--display);font-size:1.5rem;color:#fff}
+.total small{display:block;text-align:right;color:var(--muted);font-size:.85rem}
+
+/* faq */
+details{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:.75rem .9rem;margin-bottom:.55rem}
+summary{font-weight:700;font-size:1.08rem;cursor:pointer;list-style:none}
+summary::after{content:"+";float:right;color:var(--orange);font-weight:900}
+details[open] summary::after{content:"–"}
+details p{color:#c4c4c4;margin-top:.45rem}
+
+footer{text-align:center;padding:2.2rem 1rem 6rem;color:var(--muted);font-size:1rem}
+footer .f-logo{font-family:var(--display);font-weight:900;color:#fff;letter-spacing:2px;margin-bottom:.3rem}
+.float{position:fixed;right:14px;bottom:14px;z-index:30;width:56px;height:56px;border-radius:50%;background:var(--green);display:flex;align-items:center;justify-content:center;box-shadow:0 6px 20px rgba(0,0,0,.45)}
+.float svg{width:30px;height:30px;fill:#fff}
+@media(min-width:900px){h1{font-size:2rem}.hero-wrap{display:grid;grid-template-columns:1.25fr 1fr;gap:1.5rem;align-items:center;max-width:1100px;margin:1rem auto 0;padding:0 1rem}.hero-img{border-radius:14px}.cta{width:auto;padding:.9rem 1.6rem}}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="top-in">
+    <a class="logo" href="https://steelprecision.net/">STEEL PRECISION</a>
+    <a class="wa-top" href="https://wa.me/584149796282?text=Hola%2C%20quiero%20servilleteros%20con%20el%20logo%20de%20mi%20negocio" target="_blank" rel="noopener">WhatsApp</a>
+  </div>
+</header>
+
+<div class="hero-wrap">
+  <img class="hero-img" src="img/servilleteros/hero.webp" alt="Servilleteros de acero con los logos de ejemplo Café Morrocoy, El Galpón, Doña Lola y Don Toto calados en láser" width="1024" height="576" fetchpriority="high">
+  <div class="wrap hero">
+    <span class="badge">CORTE LÁSER · HECHO EN VENEZUELA</span>
+    <h1>Servilleteros con <span>el logo de tu negocio</span></h1>
+    <p class="lead">Acero calado en láser y pintura electrostática horneada. Tu marca en cada mesa, sin gastar de más.</p>
+    <div class="from"><small>Desde</small><b>$7</b><small>c/u a tasa BCV</small></div>
+    <a class="cta" href="#cotizar"><svg viewBox="0 0 24 24"><path d="M3 5h18v2H3zm0 6h18v2H3zm0 6h12v2H3z"/></svg>Cotizar con mi logo</a>
+    <div class="ticks">
+      <div>Diseño de logo gratis</div><div>Prueba digital antes de cortar</div>
+      <div>15 colores RAL</div><div>Envíos a todo el país</div>
+    </div>
+  </div>
+</div>
+
+<main class="wrap">
+
+<section id="como">
+  <h2>Así de fácil</h2>
+  <p class="sub">Tú pones la marca, nosotros el acero.</p>
+  <div class="steps">
+    <div class="step"><div><b>Envíanos tu logo</b><span>Por WhatsApp. Una foto clara sirve; nosotros lo adaptamos para el corte.</span></div></div>
+    <div class="step"><div><b>Apruebas la prueba digital</b><span>Te mostramos cómo queda en el modelo y color que elijas.</span></div></div>
+    <div class="step"><div><b>Cortamos y pintamos</b><span>Láser de fibra + pintura electrostática horneada que no se pela.</span></div></div>
+    <div class="step"><div><b>Te llega plano y lo doblas</b><span>Las líneas perforadas guían el doblez. Se arma a mano en un minuto, sin herramientas.</span></div></div>
+  </div>
+</section>
+
+<section id="modelos">
+  <h2>Modelos</h2>
+  <p class="sub">Todos en acero, con tu logo calado. Precio por unidad desde 12 piezas.</p>
+  <div class="grid" id="grid"></div>
+</section>
+
+<section id="colores">
+  <h2>Carta de colores</h2>
+  <p class="sub">Pintura electrostática en polvo poliéster, horneada. Códigos RAL de referencia; el tono real puede variar un poco según la pantalla.</p>
+  <div id="cartas"></div>
+  <p class="note">Los colores especiales llevan un pequeño recargo. ¿Necesitas otro RAL para tu marca? Lo conseguimos en pedidos grandes.</p>
+</section>
+
+<section id="precios">
+  <h2>Precio por cantidad</h2>
+  <p class="sub">Modelo Clásico, precio por unidad a tasa BCV.</p>
+  <table>
+    <thead><tr><th>Cantidad</th><th>Precio c/u</th></tr></thead>
+    <tbody>
+      <tr><td>1 a 5</td><td><b>$12</b></td></tr>
+      <tr><td>6 a 11</td><td><b>$10</b></td></tr>
+      <tr class="hl"><td>12 a 24</td><td><b>$8,50</b></td></tr>
+      <tr><td>25 o más</td><td><b>$7</b></td></tr>
+    </tbody>
+  </table>
+  <p class="note">Grande: +$3 c/u · Mesa QR: +$2 c/u · Mini: –$1,50 c/u · Colores especiales: +$0,50 c/u. Armado de fábrica (ya doblado): +$1 c/u. Pago en divisas con descuento.</p>
+</section>
+
+<section id="plano">
+  <h2>Te llega plano. Lo doblas tú.</h2>
+  <p class="sub">Así ahorras en envío y no se golpea en el camino.</p>
+  <div class="flat">
+    <img src="img/servilleteros/plano.webp" alt="Servilletero Don Toto en café óxido, plano con líneas perforadas, junto a uno ya doblado" width="1024" height="576" loading="lazy">
+    <ul>
+      <li>Apoya la pieza en el borde de una mesa justo en la línea perforada.</li>
+      <li>Dobla hacia arriba con las dos manos hasta 90°. Repite en la otra línea.</li>
+      <li>Listo: rellena de servilletas. Sin tornillos ni soldadura.</li>
+      <li>12 piezas planas caben en una caja pequeña: el envío sale mucho más barato.</li>
+    </ul>
+  </div>
+</section>
+
+<section id="para">
+  <h2>Ideal para</h2>
+  <div class="for">
+    <span>Restaurantes</span><span>Pizzerías</span><span>Cafeterías</span><span>Panaderías</span><span>Areperas</span><span>Food trucks</span><span>Hamburgueserías</span><span>Hoteles</span><span>Bodas y eventos</span><span>Franquicias</span>
+  </div>
+</section>
+
+<section id="cotizar">
+  <h2>Arma tu pedido</h2>
+  <p class="sub">Calcula el precio y envíalo por WhatsApp. Te respondemos con la prueba de tu logo.</p>
+  <div class="quote">
+    <label for="q-model">Modelo</label>
+    <select id="q-model"></select>
+    <label for="q-color">Color</label>
+    <select id="q-color"></select>
+    <label for="q-n">Cantidad</label>
+    <div class="qty"><button type="button" id="minus" aria-label="Menos">–</button><input id="q-n" type="number" inputmode="numeric" min="1" value="12"><button type="button" id="plus" aria-label="Más">+</button></div>
+    <label for="q-biz">Nombre de tu negocio y ciudad</label>
+    <input id="q-biz" type="text" placeholder="Ej: Pizzería Don Toto, Maracay">
+    <label class="check"><input type="checkbox" id="q-arm"> Lo quiero ya armado (+$1 c/u)</label>
+    <div class="total"><span>Total estimado</span><div><b id="q-total">$0</b><small id="q-unit"></small></div></div>
+    <button class="cta" id="send" type="button"><svg viewBox="0 0 24 24"><path d="M12 0C5.4 0 0 5.4 0 12c0 2.1.6 4.2 1.6 6L0 24l6.2-1.6c1.8 1 3.8 1.5 5.8 1.5 6.6 0 12-5.4 12-12S18.6 0 12 0z"/></svg>Enviar pedido por WhatsApp</button>
+    <p class="note" id="q-ex">Ejemplos de pedido: 12 Clásicos rojos para Panadería Trigo Dorado, 20 Mesa QR negros para Café Morrocoy.</p>
+    <p class="note">Envío por cobrar a destino (MRW, Zoom o Tealca). El precio final se confirma al ver tu logo.</p>
+  </div>
+</section>
+
+<section id="faq">
+  <h2>Preguntas frecuentes</h2>
+  <details><summary>¿Qué necesito para pedir?</summary><p>Tu logo (foto, PDF o imagen de Instagram), el modelo, el color y la cantidad. Te enviamos una prueba digital gratis antes de cortar.</p></details>
+  <details><summary>¿Cualquier logo se puede calar?</summary><p>Casi todos. Las letras con partes cerradas (como la O o la A) se adaptan con pequeños "puentes" para que no se caigan; nosotros hacemos ese ajuste y te lo mostramos en la prueba.</p></details>
+  <details><summary>¿Cuánto tarda?</summary><p>Entre 3 y 5 días hábiles después de aprobar la prueba y confirmar el pago, según la cantidad.</p></details>
+  <details><summary>¿Es difícil de doblar?</summary><p>No. Las líneas perforadas hacen que doble justo donde debe, a mano y sin herramientas. Si prefieres, te lo enviamos armado.</p></details>
+  <details><summary>¿Se oxida o se pela?</summary><p>Usamos pintura electrostática en polvo horneada, la misma de rejas y muebles metálicos. Aguanta el uso diario y se limpia con un paño húmedo.</p></details>
+  <details><summary>¿Hacen envíos?</summary><p>Sí, a toda Venezuela, por cobrar a destino. Retiro en Barquisimeto (Nueva Segovia) previa cita.</p></details>
+  <details><summary>¿Cómo pago?</summary><p>Pago móvil, transferencia o divisas (precios a tasa BCV; en divisas tienes descuento).</p></details>
+</section>
+
+</main>
+
+<footer>
+  <div class="f-logo">STEEL PRECISION</div>
+  <p>📱 WhatsApp: <a href="https://wa.me/584149796282">0414-979-6282</a></p>
+  <p>📍 Barquisimeto, Lara · Envíos a todo el país</p>
+</footer>
+
+<a class="float" href="https://wa.me/584149796282?text=Hola%2C%20quiero%20servilleteros%20con%20el%20logo%20de%20mi%20negocio" target="_blank" rel="noopener" aria-label="Escribir por WhatsApp">
+  <svg viewBox="0 0 24 24"><path d="M17.5 14.4c-.3-.1-1.7-.8-2-.9-.3-.1-.5-.1-.7.1-.2.3-.8.9-.9 1.1-.2.2-.3.2-.6.1-.3-.1-1.2-.5-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6l.4-.5c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.4s1 2.8 1.2 3c.1.2 2 3.1 4.9 4.3.7.3 1.2.5 1.6.6.7.2 1.3.2 1.8.1.6-.1 1.7-.7 1.9-1.4.2-.7.2-1.3.2-1.4-.1-.1-.3-.2-.6-.3zM12 21.8c-1.8 0-3.5-.5-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4C2.7 15.6 2.2 13.8 2.2 12 2.2 6.6 6.6 2.2 12 2.2S21.8 6.6 21.8 12 17.4 21.8 12 21.8zM12 0C5.4 0 0 5.4 0 12c0 2.1.6 4.2 1.6 6L0 24l6.2-1.6c1.8 1 3.8 1.5 5.8 1.5 6.6 0 12-5.4 12-12S18.6 0 12 0z"/></svg>
+</a>
+
+<script>
+const WA='584149796282';
+// Precio base (Clásico) por tramo de cantidad, a tasa BCV
+const tiers=[[25,7],[12,8.5],[6,10],[1,12]];
+const models=[
+  {id:'SP-S1',name:'Clásico',img:'clasico',size:'14 × 11 cm · base 4,5 cm',delta:0,chips:['Logo por ambas caras','Servilleta estándar'],desc:'El de siempre para mesas: tu logo se ve desde los dos lados.',ex:'Ejemplo: Panadería Trigo Dorado, rojo tráfico'},
+  {id:'SP-S2',name:'Grande / Bar',img:'grande',size:'18 × 13 cm · base 5,5 cm',delta:3,chips:['Logo más grande','Servilleta grande'],desc:'Para barras, mesas grandes y servilletas tipo lunch.',ex:'Ejemplo: El Galpón Burger Bar, negro mate'},
+  {id:'SP-S3',name:'Mesa QR',img:'mesa-qr',size:'14 × 10 cm · respaldo 15 cm',delta:2,chips:['Porta tarjeta QR','Menú digital'],desc:'Logo al frente y respaldo alto para la tarjeta con el QR de tu menú o tu Instagram.',ex:'Ejemplo: Café Morrocoy, negro mate'},
+  {id:'SP-S4',name:'Mini Cafetín',img:'mini',size:'11,5 × 9 cm · base 4 cm',delta:-1.5,chips:['Compacto','Servilleta de cafetín'],desc:'Para barras de café, panaderías y espacios pequeños.',ex:'Ejemplo: Arepera Doña Lola, blanco'}
+];
+// Carta de colores (proveedor: poliéster en polvo, códigos RAL). hex = aproximado para pantalla.
+const colores=[
+ {g:'Neutros',items:[
+  ['Negro mate','RAL 9005 · microtexturizado mate','#0e0e10',1],
+  ['Negro','RAL 9005 · semibrillante','#0a0a0a',0],
+  ['Negro texturizado','RAL 9005 · semibrillante','#111113',1],
+  ['Blanco','RAL 9003 · liso brillante','#f4f4f4',0],
+  ['Blanco texturizado','RAL 9003 · semibrillante','#efefed',1],
+  ['Gris claro','RAL 7035 · liso brillante','#cbd0cc',0],
+  ['Gris claro texturizado','RAL 7035 · brillante','#c5c9c5',1],
+  ['Gris tráfico texturizado','RAL 7042 · semibrillante','#8f9695',1]]},
+ {g:'Colores',items:[
+  ['Rojo tráfico','RAL 3020 · brillante','#c1121c',0],
+  ['Azul ultramar','RAL 5002 · brillante','#20214f',0],
+  ['Verde musgo','RAL 6005 · brillante','#114232',0],
+  ['Verde hoja','RAL 6018 · brillante','#57a639',0]]},
+ {g:'Especiales',extra:0.5,items:[
+  ['Aluminio','RAL 9006 · semibrillante','linear-gradient(135deg,#d4d6d8,#8e9194 55%,#c9cbcd)',0],
+  ['Dorado','metalizado brillante','linear-gradient(135deg,#f1d98a,#b8892e 55%,#e9c766)',0],
+  ['Café óxido','microtexturizado mate','#5b3a29',1]]}
+];
+const cextra={};
+document.getElementById('cartas').innerHTML=colores.map(gr=>`<div class="cgroup"><h3>${gr.g}${gr.extra?`<small>+$${gr.extra.toFixed(2).replace('.',',')} c/u</small>`:''}</h3><div class="cgrid">${
+  gr.items.map(([n,d,c,t])=>{cextra[n]=gr.extra||0;return `<div class="chip"><i class="${t?'tex':''}" style="${c.startsWith('#')?'background-color':'background'}:${c}"></i><div><b>${n}</b><span>${d}</span></div></div>`}).join('')}</div></div>`).join('');
+document.getElementById('q-color').innerHTML=colores.map(gr=>`<optgroup label="${gr.g}">${gr.items.map(([n,d])=>`<option value="${n}">${n} (${d})</option>`).join('')}</optgroup>`).join('');
+const fmt=n=>'$'+(Math.round(n*100)/100).toLocaleString('es-VE',{minimumFractionDigits:n%1?2:0,maximumFractionDigits:2});
+const base=q=>tiers.find(t=>q>=t[0])[1];
+const grid=document.getElementById('grid'), sel=document.getElementById('q-model');
+grid.innerHTML=models.map((m,i)=>`<article class="card">
+  <img src="img/servilleteros/${m.img}.webp" alt="Servilletero ${m.name} con logo calado (${m.ex})" loading="lazy" width="1024" height="576">
+  <div class="body">
+    <div><div class="name">${m.name}</div><div class="code">${m.id} · ${m.size}</div></div>
+    <div class="chips">${m.chips.map(c=>`<span>${c}</span>`).join('')}</div>
+    <p class="desc">${m.desc}</p><p class="code">${m.ex}</p>
+    <div class="row"><div class="price">desde ${fmt(7+m.delta)}<small>c/u · 25+ piezas · tasa BCV</small></div>
+    <button class="pick" data-i="${i}">Elegir</button></div>
+  </div></article>`).join('');
+sel.innerHTML=models.map((m,i)=>`<option value="${i}">${m.name} (${m.size})</option>`).join('');
+const n=document.getElementById('q-n'),arm=document.getElementById('q-arm'),col=document.getElementById('q-color'),biz=document.getElementById('q-biz');
+function calc(){
+  const q=Math.max(1,parseInt(n.value)||1), m=models[sel.value];
+  const unit=base(q)+m.delta+(arm.checked?1:0)+(cextra[col.value]||0);
+  document.getElementById('q-total').textContent=fmt(unit*q);
+  document.getElementById('q-unit').textContent=`${q} × ${fmt(unit)} c/u · tasa BCV`;
+  return {q,m,unit};
+}
+[sel,n,arm,col].forEach(e=>e.addEventListener('input',calc));
+document.getElementById('minus').onclick=()=>{n.value=Math.max(1,(parseInt(n.value)||1)-1);calc()};
+document.getElementById('plus').onclick=()=>{n.value=(parseInt(n.value)||0)+1;calc()};
+grid.addEventListener('click',e=>{const b=e.target.closest('.pick');if(!b)return;sel.value=b.dataset.i;calc();document.getElementById('cotizar').scrollIntoView()});
+document.getElementById('send').onclick=()=>{
+  const {q,m,unit}=calc();
+  const msg=`Hola, quiero servilleteros personalizados:\n• Modelo: ${m.name} (${m.id})\n• Color: ${col.options[col.selectedIndex].text}\n• Cantidad: ${q}\n• ${arm.checked?'Armados':'Planos (los doblo yo)'}\n• Negocio: ${biz.value||'-'}\n• Estimado: ${fmt(unit*q)} (${fmt(unit)} c/u a tasa BCV)\nLes envío mi logo por aquí.`;
+  window.open(`https://wa.me/${WA}?text=${encodeURIComponent(msg)}`,'_blank');
+};
+calc();
+</script>
+</body>
+</html>
