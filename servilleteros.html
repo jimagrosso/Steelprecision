@@ -300,10 +300,10 @@ document.getElementById('gnext').onclick=()=>gal.scrollBy({left:step(),behavior:
 
 const tiers=[[25,7],[12,8.5],[6,10],[1,12]];
 const models=[
-  {id:'SP-S1',name:'Clásico',img:'clasico',size:'14 × 11 cm · base 4,5 cm',delta:0,chips:['Logo por ambas caras','Servilleta estándar'],desc:'El de siempre para mesas: tu logo se ve desde los dos lados.',ex:'Ejemplo: Panadería Trigo Dorado'},
-  {id:'SP-S2',name:'Grande',img:'grande',size:'18 × 13 cm · base 5,5 cm',delta:3,chips:['Logo más grande','Servilleta grande'],desc:'Para barras, mesas grandes y servilletas tipo lunch.',ex:'Ejemplo: El Galpón Burger Bar'},
-  {id:'SP-S3',name:'Mesa QR',img:'mesa-qr',size:'14 × 10 cm · respaldo 15 cm',delta:2,chips:['Porta tarjeta QR','Menú digital'],desc:'Logo al frente y respaldo alto para el QR de tu menú o tu Instagram.',ex:'Ejemplo: Café Morrocoy'},
-  {id:'SP-S4',name:'Mini',img:'mini',size:'11,5 × 9 cm · base 4 cm',delta:-1.5,chips:['Compacto','Servilleta de cafetín'],desc:'Para barras de café, panaderías y espacios pequeños.',ex:'Ejemplo: Arepera Doña Lola'}
+  {id:'SP-S1',name:'Clásico',img:'estilo-script',size:'14 × 11 cm · base 4,5 cm',delta:0,chips:['Logo por ambas caras','Servilleta estándar'],desc:'El de siempre para mesas: tu logo se ve desde los dos lados.',ex:'Ejemplo: Pastelería Dulce Canela · Blanco'},
+  {id:'SP-S2',name:'Grande',img:'estilo-deco',size:'18 × 13 cm · base 5,5 cm',delta:3,chips:['Logo más grande','Servilleta grande'],desc:'Para barras, mesas grandes y servilletas tipo lunch.',ex:'Ejemplo: Bar La Copa Dorada · Dorado'},
+  {id:'SP-S3',name:'Mesa QR',img:'mesa-qr',size:'14 × 10 cm · respaldo 15 cm',delta:2,chips:['Porta tarjeta QR','Menú digital'],desc:'Logo al frente y respaldo alto para el QR de tu menú o tu Instagram.',ex:'Ejemplo: Café Morrocoy · Negro mate'},
+  {id:'SP-S4',name:'Mini',img:'estilo-botanico',size:'11,5 × 9 cm · base 4 cm',delta:-1.5,chips:['Compacto','Servilleta de cafetín'],desc:'Para barras de café, panaderías y espacios pequeños.',ex:'Ejemplo: Flor de Café · Verde musgo'}
 ];
 const colores=[
  {g:'Neutros',items:[
@@ -323,7 +323,7 @@ const fmt=n=>'$'+(Math.round(n*100)/100).toLocaleString('es-VE',{minimumFraction
 const base=q=>tiers.find(t=>q>=t[0])[1];
 const grid=document.getElementById('grid'),sel=document.getElementById('q-model');
 grid.innerHTML=models.map((m,i)=>`<article class="card">
-  <img src="img/servilleteros/${m.img}.webp" alt="Servilletero ${m.name} con logo calado (${m.ex})" loading="lazy" width="1024" height="576">
+  <img src="img/servilleteros/${m.img}.webp" alt="Servilletero ${m.name} con logo calado (${m.ex})" loading="lazy" width="819" height="604">
   <div class="body">
     <div><div class="name">${m.name}</div><div class="code">${m.id} · ${m.size}</div></div>
     <div class="chips">${m.chips.map(c=>`<span>${c}</span>`).join('')}</div>
