@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Portallaves de acero personalizados | Steel Precision</title>
-<meta name="description" content="Portallaves de pared en acero cortado con láser y pintura electrostática, con el nombre de tu familia. Escoge el diseño y pídelo por WhatsApp. Envíos a toda Venezuela.">
+<meta name="description" content="Portallaves de pared en acero cortado con láser y pintura electrostática, con el nombre de tu familia o con tu propio diseño. US$ 25 con envío gratis a toda Venezuela.">
 <meta property="og:title" content="Portallaves de acero con el nombre de tu familia | Steel Precision">
-<meta property="og:description" content="Corte láser + pintura electrostática. Escoge el diseño, escribe tu apellido y pídelo por WhatsApp. Desde US$ 20.">
+<meta property="og:description" content="Corte láser + pintura electrostática. Escoge el diseño o mándanos tu idea. US$ 25 con envío gratis a toda Venezuela.">
 <meta property="og:image" content="https://steelprecision.net/img/portallaves/montana-bandeja-1.webp">
 <meta name="claude:search" content="Landing de venta de portallaves de pared en acero cortados con láser CNC y personalizados con el apellido de la familia. El visitante escoge un diseño (gato en la ventana, perro, casa, pajaritos, montaña, 4x4), escribe su nombre, elige el color y pide por WhatsApp. Estilo limpio, pared clara y siluetas negras.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -60,8 +60,8 @@ button,input{font:inherit}
   <div class="stage"><svg id="heroSvg" viewBox="0 0 300 400" aria-label="Vista previa del portallaves"></svg></div>
   <div class="txt">
     <h1>Tu portallaves de acero, con el nombre de tu familia</h1>
-    <p>Cortado con láser en lámina de acero y pintado en electrostática. Escoge entre 16 diseños, escribe tu apellido y mira cómo queda.</p>
-    <p class="price">Precio de lanzamiento: desde <b id="priceTag">US$ 20</b> · envíos a toda Venezuela</p>
+    <p>Cortado con láser en lámina de acero y pintado en electrostática. Escoge entre 16 diseños, escribe tu apellido y mira cómo queda. ¿Tienes otra idea? <a href="#tu-diseno" style="color:var(--acc);font-weight:600">También lo hacemos a tu medida</a>.</p>
+    <p class="price"><b id="priceTag">US$ 25</b> con <b>envío gratis</b> a toda Venezuela</p>
     <a class="btn" id="ctaTop" href="#">Pedir el mío por WhatsApp</a>
   </div>
 </header>
@@ -101,6 +101,26 @@ button,input{font:inherit}
 </div></section>
 
 <style>
+.own{background:var(--card)}
+.own ol{margin:18px 0;padding:0;list-style:none;display:grid;gap:12px;counter-reset:n}
+.own li{display:grid;grid-template-columns:40px 1fr;gap:12px;align-items:start;counter-increment:n}
+.own li::before{content:counter(n);width:40px;height:40px;border-radius:50%;background:var(--acc);color:#fff;font-weight:700;display:grid;place-items:center}
+.own li b{display:block}
+.own li span{color:var(--soft);font-size:15px}
+</style>
+<section class="own" id="tu-diseno"><div class="w">
+  <h2>¿Tienes un diseño en mente?</h2>
+  <p style="color:var(--soft);margin:0">Tu mascota, tu carro o tu moto, el logo de tu negocio, una frase o la silueta de tu ciudad: lo dibujamos y lo cortamos en acero para ti.</p>
+  <ol>
+    <li><div><b>Mándanos la foto o la idea</b><span>Por WhatsApp, aunque sea un dibujo hecho a mano.</span></div></li>
+    <li><div><b>Te enviamos la vista previa</b><span>Con tu nombre y la medida, para que la apruebes antes de cortar.</span></div></li>
+    <li><div><b>La cortamos, la pintamos y te la enviamos</b><span>Pintura electrostática y envío gratis a toda Venezuela.</span></div></li>
+  </ol>
+  <p class="price" style="margin:0 0 16px">Desde <b style="color:var(--acc)">US$ 25</b> con envío gratis · si lo quieres más grande, te lo cotizamos</p>
+  <a class="btn" id="ctaOwn" href="#">Enviar mi idea por WhatsApp</a>
+</div></section>
+
+<style>
 .why{background:#1b1916;color:#f3ede4}
 .grid3{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:22px;margin-top:20px}
 .grid3 b{display:block;font-size:19px;margin-bottom:4px;color:#fff}
@@ -131,7 +151,7 @@ button,input{font:inherit}
 <section class="ideas"><div class="w">
   <h2>El regalo perfecto para…</h2>
   <div class="chips"><span>Casa nueva</span><span>Recién casados</span><span>Amantes de los gatos</span><span>Amantes de los perros</span><span>Día de las madres</span><span>Navidad</span><span>Fanáticos del 4x4</span><span>Negocios y consultorios con su logo</span></div>
-  <p style="margin:20px 0 0;color:var(--soft)">¿Tienes otra idea, la silueta de tu mascota o el logo de tu negocio? Mándanos la foto por WhatsApp y te lo diseñamos.</p>
+  <p style="margin:20px 0 0;color:var(--soft)">¿No ves el tuyo? <a href="#tu-diseno" style="color:var(--acc);font-weight:600">Pídelo con tu propio diseño</a>.</p>
 </div></section>
 
 <style>
@@ -143,7 +163,7 @@ button,input{font:inherit}
   <h2>Preguntas frecuentes</h2>
   <details><summary>¿Cuánto mide?</summary><p>La pieza estándar mide unos 28 × 24 cm, en lámina de acero de 1,2 mm con los ganchos doblados de la misma pieza. También lo hacemos más grande o más pequeño.</p></details>
   <details><summary>¿Cuánto tarda?</summary><p>Lo fabricamos en pocos días después de confirmar el diseño. Antes de cortar te mandamos la vista previa con tu nombre para que la apruebes.</p></details>
-  <details><summary>¿Hacen envíos?</summary><p>Sí, a toda Venezuela, cobro a destino. En Barquisimeto (Nueva Segovia) se puede retirar previa cita.</p></details>
+  <details><summary>¿Hacen envíos?</summary><p>Sí, y el envío es gratis a toda Venezuela. En Barquisimeto (Nueva Segovia) también puedes retirarlo previa cita.</p></details>
   <details><summary>¿Cómo pago?</summary><p>Divisas o bolívares a tasa BCV. Escríbenos y te pasamos los datos.</p></details>
   <details><summary>¿Lo hacen con el logo de mi negocio?</summary><p>Sí. Mándanos el logo y te hacemos el portallaves (o un letrero) con tu marca.</p></details>
 </div></section>
@@ -163,7 +183,7 @@ footer{padding:22px 18px;text-align:center;font-size:14px;color:var(--soft)}
 <script>
 {
 const PHONE='584149796282';
-const PRICE='US$ 20';
+const PRICE='US$ 25';
 const WALL='#ebe3d8';
 const st={d:'lc',c:'negro',n:'Fam. Pérez',r:0};
 
@@ -218,13 +238,14 @@ const keyShapes=[
  (x,y)=>`<g><circle cx="${x}" cy="${y+12}" r="10" fill="none" stroke="#9a9ea3" stroke-width="2.5"/><rect x="${x-12}" y="${y+22}" width="24" height="36" rx="10" fill="#8f9399"/><circle cx="${x}" cy="${y+34}" r="3.5" fill="#222"/><circle cx="${x}" cy="${y+46}" r="3.5" fill="#222"/><rect x="${x-3}" y="${y+56}" width="6" height="32" fill="#b9bcc0"/></g>`
 ];
 
-const ORDER=['gato','lc','moto','montana','pinos','pluma','pajaros','gatobarra','gatos','buho','pez','paseo','hometxt','keystxt','lovetxt','casa'];
-const NAME=k=>(ART[k]||TR[k]).n;
+const ORDER=['propio','gato','lc','moto','montana','pinos','pluma','pajaros','gatobarra','gatos','buho','pez','paseo','hometxt','keystxt','lovetxt','casa'];
+const NAME=k=>k==='propio'?'Tu propio diseño':(ART[k]||TR[k]).n;
 const FONT=`font-family="'Big Shoulders Stencil Display',Impact,sans-serif" font-weight="800"`;
 const nameTxt=(cx,cy,w,h,nm)=>{const fs=Math.min(h*.8,w/(Math.max(nm.length,4)*.52));return `<text class="nm" x="${cx}" y="${cy+fs*.35}" text-anchor="middle" ${FONT} font-size="${fs.toFixed(1)}" fill="${WALL}" letter-spacing="1"></text>`};
 const pegsAt=(y,n,keys)=>{let o='';const step=220/(n+1);for(let i=1;i<=n;i++){const x=40+step*i;o+=`<rect x="${x-4}" y="${y}" width="8" height="12" rx="2" fill="#c8c2b8"/><circle cx="${x}" cy="${y+14}" r="5" fill="#d9d3c9"/>`;if(keys)o+=keyShapes[i%3](x,y+10);}return o;};
 function build(k,name,keys,shelf){
  const nm=(name||'').trim();
+ if(k==='propio')return {vb:`0 60 300 ${(keys?400:342)-60}`,svg:`<rect x="34" y="80" width="232" height="200" rx="14" fill="none" stroke="currentColor" stroke-width="5" stroke-dasharray="14 10"/><text x="150" y="172" text-anchor="middle" font-family="Fraunces,Georgia,serif" font-weight="700" font-size="44" fill="currentColor">Tu idea</text><text x="150" y="214" text-anchor="middle" font-family="Outfit,sans-serif" font-size="17" fill="currentColor">mascota · carro · logo · frase</text><rect x="30" y="288" width="240" height="30" rx="4" fill="currentColor"/>${nm?nameTxt(150,303,230,30,nm):''}${pegsAt(316,4,keys)}`};
  if(ART[k]){const t=ART[k].top;
   return {vb:`0 ${t} 300 ${(keys?400:342)-t}`,svg:`<g fill="currentColor">${ART[k].a}<rect x="30" y="288" width="240" height="30" rx="4"/>${shelf?'<rect x="18" y="280" width="264" height="9" rx="2" opacity=".75"/>':''}</g>${nm?nameTxt(150,303,230,30,nm):''}${pegsAt(316,4,keys)}`};}
  const d=TR[k];let svg=`<path fill="currentColor" fill-rule="evenodd" d="${d.d}"/>`,H=d.h;
@@ -247,11 +268,12 @@ function paint(){
  document.querySelectorAll('#shelf button').forEach(b=>b.setAttribute('aria-pressed',+b.dataset.k===st.r));
  const noName=TR[st.d]&&!TR[st.d].bar&&!TR[st.d].plate;
  $('noName').hidden=!noName;
- const sum=`Diseño "${NAME(st.d)}", nombre "${noName?'(este modelo va sin nombre)':(st.n.trim()||'sin nombre')}", color ${col.n}${st.r?', con repisa doblada (precio a consultar)':''} · desde ${PRICE}`;
+ const sum=`Diseño ${st.d==='propio'?'propio (te mando la foto o la idea)':'"'+NAME(st.d)+'"'}, nombre "${noName?'(este modelo va sin nombre)':(st.n.trim()||'sin nombre')}", color ${col.n}${st.r?', con repisa doblada (precio a consultar)':''} · ${PRICE} con envío gratis`;
  $('sumTxt').textContent=sum;
  const msg=encodeURIComponent(`Hola, quiero un portallaves de acero personalizado: ${sum}.`);
  const url=`https://wa.me/${PHONE}?text=${msg}`;
  ['ctaTop','ctaCfg','ctaEnd'].forEach(i=>$(i).href=url);
+ $('ctaOwn').href=`https://wa.me/${PHONE}?text=${encodeURIComponent('Hola, tengo una idea para un portallaves personalizado de acero. Te mando la foto: ')}`;
 }
 
 $('designs').innerHTML=ORDER.map(k=>{const r=build(k,'',false);return `<button class="d" data-k="${k}" aria-pressed="false"><svg viewBox="${r.vb}">${r.svg}</svg><span>${NAME(k)}</span></button>`}).join('');
