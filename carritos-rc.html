@@ -4,9 +4,9 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Carros a Control Remoto 4x4 | Steel Precision</title>
-<meta name="description" content="Catálogo de carros a control remoto 4x4: Land Cruiser Machito, Jeep Cherokee, Rubicon, FJ Cruiser, Defender y Raptor. Escalas 1:10 y 1:12. Barquisimeto, envíos a todo el país.">
+<meta name="description" content="Catálogo de carros a control remoto 4x4 escala 1:10: FJ Cruiser, Defender y Raptor. Barquisimeto, envíos a todo el país.">
 <meta property="og:title" content="Carros a Control Remoto 4x4 | Steel Precision">
-<meta property="og:description" content="Machitos, Rubicon, FJ Cruiser, Defender y Raptor a control remoto. Desde $150 a tasa BCV.">
+<meta property="og:description" content="FJ Cruiser, Defender y Raptor a control remoto, escala 1:10. $280 a tasa BCV.">
 <meta property="og:image" content="https://steelprecision.net/img/carritos-rc/fj-azul.webp">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -66,11 +66,6 @@ footer .f-logo{font-family:var(--display);font-weight:900;color:#fff;letter-spac
     <a class="logo" href="https://steelprecision.net/">STEEL PRECISION</a>
     <a class="wa-top" href="https://wa.me/584149796282?text=Hola%2C%20vi%20el%20cat%C3%A1logo%20de%20carros%20a%20control%20remoto" target="_blank" rel="noopener">WhatsApp</a>
   </div>
-  <nav class="tabs" aria-label="Categorías">
-    <a href="#grandes">Grandes 1:10<b>$280</b></a>
-    <a href="#rubicon">Rubicon<b>$170</b></a>
-    <a href="#pequenos">Pequeños 1:12<b>$150</b></a>
-  </nav>
 </header>
 
 <h1 style="position:absolute;left:-9999px">Carros a control remoto 4x4 · Steel Precision</h1>
@@ -85,25 +80,6 @@ footer .f-logo{font-family:var(--display);font-weight:900;color:#fff;letter-spac
   <div class="grid" id="grid-grandes"></div>
 </section>
 
-<!-- ===== RUBICON ===== -->
-<section id="rubicon">
-  <div class="sec-head">
-    <h2>Jeep Rubicon · 1:12</h2>
-    <div class="sec-price">$170<small>tasa BCV</small></div>
-  </div>
-  <p class="sec-sub">Puertas tubulares, motor 390 y suspensión independiente.</p>
-  <div class="grid" id="grid-rubicon"></div>
-</section>
-
-<!-- ===== PEQUEÑOS 1:12 ===== -->
-<section id="pequenos">
-  <div class="sec-head">
-    <h2>Pequeños · Escala 1:12</h2>
-    <div class="sec-price">$150<small>tasa BCV</small></div>
-  </div>
-  <p class="sec-sub">Land Cruiser Machito y Jeep Cherokee. 4x4 con acelerador y dirección proporcional.</p>
-  <div class="grid" id="grid-pequenos"></div>
-</section>
 
 <div class="info">
   <div class="info-box">
@@ -133,8 +109,6 @@ const WA = '584149796282';
 const ico = '<svg viewBox="0 0 24 24"><path d="M12 0C5.4 0 0 5.4 0 12c0 2.1.6 4.2 1.6 6L0 24l6.2-1.6c1.8 1 3.8 1.5 5.8 1.5 6.6 0 12-5.4 12-12S18.6 0 12 0zm5.5 14.4c-.3-.1-1.7-.8-2-.9-.3-.1-.5-.1-.7.1-.2.3-.8.9-.9 1.1-.2.2-.3.2-.6.1-.3-.1-1.2-.5-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6l.4-.5c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.4s1 2.8 1.2 3c.1.2 2 3.1 4.9 4.3 2.4.9 2.9.7 3.4.7.6-.1 1.7-.7 1.9-1.4.2-.7.2-1.3.2-1.4-.1-.1-.3-.2-.6-.3z"/></svg>';
 
 const grandes = ['4x4','Escala 1:10','Luces LED','Batería recargable'];
-const rubi = ['4x4','Escala 1:12','Motor 390','Luces'];
-const peq = ['4x4','Escala 1:12','Luces','Batería USB'];
 
 const data = {
   'grid-grandes': [
@@ -146,17 +120,6 @@ const data = {
     {img:'defender-camuflaje', name:'Defender Camuflaje', model:'ZP1001', chips:[...grandes,'Parrilla de techo'], price:280},
     {img:'raptor-azul', name:'Pickup Raptor Azul "Violent"', model:'ZP1010', chips:grandes, price:280},
     {img:'raptor-negra', name:'Pickup Raptor Negra', model:'ZP1009', chips:grandes, price:280}
-  ],
-  'grid-rubicon': [
-    {img:'rubicon', name:'Jeep Rubicon Negro', model:'MN-128', chips:[...rubi,'Puertas tubulares'], price:170},
-    {img:'rubicon-ejes', name:'Jeep Rubicon Negro + ejes de metal', model:'MN-128', chips:[...rubi,'Cardanes de metal'], price:170}
-  ],
-  'grid-pequenos': [
-    {img:'machito-rojo', name:'Land Cruiser Machito Rojo', model:'MN-82 · LC79', chips:peq, price:150},
-    {img:'machito-beige', name:'Land Cruiser Machito Beige', model:'MN-82 · LC79', chips:peq, price:150},
-    {img:'machito-plata', name:'Land Cruiser Machito Plata', model:'MN-82 · LC79 versión mejorada', chips:[...peq,'Luces sincronizadas'], price:150},
-    {img:'mn82s-camper', name:'Land Cruiser con Cabina Camper', model:'MN-82S', chips:[...peq,'5 puertas que abren'], price:150},
-    {img:'cherokee', name:'Jeep Cherokee Gris Plata', model:'MN-78', chips:[...peq,'Barra de luces'], price:150}
   ]
 };
 
